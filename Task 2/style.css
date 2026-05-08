@@ -1,0 +1,150 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+}
+
+.left-content{
+    width: 45%;
+}
+
+.right-content{
+    width: 45%;
+}
+
+.logo{
+    width: 300px;
+}
+
+h1{
+    letter-spacing: 5px;
+    font-size: 32px;
+}
+
+p{
+    color: gray;
+    font-size: 28px;
+}
+
+.store-buttons img{
+    width: 180px;
+    margin-right: 10px;
+}
+
+.top-image{
+    width: 100%;
+}
+
+.feature-section{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 80px;
+}
+
+.feature-image{
+    width: 35%;
+}
+
+.feature-text{
+    width: 40%;
+    text-align: center;
+}
+
+h2{
+    letter-spacing: 6px;
+    font-size: 36px;
+}
+
+
+.messages-section{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 100px 80px;
+}
+
+.messages-text{
+    width: 40%;
+    text-align: center;
+}
+
+.messages-text h2{
+    letter-spacing: 6px;
+    font-size: 36px;
+    color: black;
+}
+
+.messages-text p{
+    font-size: 28px;
+    color: gray;
+    line-height: 1.5;
+}
+
+.messages-image{
+    width: 35%;
+}
+
+.messages-image img{
+    width: 100%;
+}
+
+.future-section{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 100px 80px;
+}
+
+.future-image{
+    width: 40%;
+}
+
+.future-image img{
+    width: 100%;
+}
+
+.future-text{
+    width: 40%;
+    text-align: center;
+}
+
+.future-text h2{
+    letter-spacing: 6px;
+    font-size: 36px;
+    color: black;
+}
+
+.future-text p{
+    font-size: 28px;
+    color: gray;
+    line-height: 1.5;
+}
+
+.vector-image{
+    width: 90%;
+    margin-bottom: 30px;
+    opacity: 0.4;
+}
+
+footer{
+    text-align: center;
+    padding: 80px;
+}
+
+footer span{
+    color: #4aa3ff;
+}
+
+.footer-logo{
+    width: 80px;
+    margin-top: 20px;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Design</title>
+
+    <style>
+
+        body{
+            margin: 0;
+            padding: 10px;
+            background: white;
+            font-family: serif;
+        }
+
+        header,
+        nav,
+        aside,
+        main,
+        footer{
+            background-color: #e5e8eb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        header{
+            height: 80px;
+        }
+
+        nav{
+            height: 60px;
+        }
+
+        section{
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        aside{
+            width: 20%;
+            height: 350px;
+        }
+
+        main{
+            width: 60%;
+            height: 350px;
+        }
+
+        footer{
+            height: 60px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <header>
+        Header
+    </header>
+
+    <nav>
+        Navigation Menu
+    </nav>
+
+    <section>
+
+        <aside>
+            Content
+        </aside>
+
+        <main>
+            Main Content
+        </main>
+
+        <aside>
+            Content
+        </aside>
+
+    </section>
+
+    <footer>
+        Footer
+    </footer>
+
+</body>
+</html>
